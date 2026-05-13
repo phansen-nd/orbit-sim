@@ -3,11 +3,10 @@
   <div id="controls">
     <div id="body-info-panel">
       <div class="body-info" *ngFor="let body of engine.bodies">
-        <mat-checkbox
-          [(ngModel)]="body.visible"
-          [ngStyle]="{ color: body.color }"
-          >{{ body.name }}</mat-checkbox
-        >
+        <label [ngStyle]="{ color: body.color }">
+          <input type="checkbox" [(ngModel)]="body.visible" />
+          {{ body.name }}
+        </label>
         <div
           class="position"
           [ngStyle]="{ color: body.color }"

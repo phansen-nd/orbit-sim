@@ -1,7 +1,6 @@
 import { Component, ElementRef, OnInit } from "@angular/core";
 import { CommonModule } from "@angular/common";
 import { FormsModule } from "@angular/forms";
-import { MatCheckboxModule } from "@angular/material/checkbox";
 import { MatButtonModule } from "@angular/material/button";
 import { MatSliderModule } from "@angular/material/slider";
 import { Vector2D, OrbitalBody } from "./src/models";
@@ -11,7 +10,7 @@ import { OrbitalEngine } from "./src/physics";
 @Component({
   selector: "app-orbit",
   standalone: true,
-  imports: [CommonModule, FormsModule, MatCheckboxModule, MatButtonModule, MatSliderModule],
+  imports: [CommonModule, FormsModule, MatButtonModule, MatSliderModule],
   templateUrl: "./orbit.component.html",
   styleUrls: ["./orbit.component.scss"],
 })
